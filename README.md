@@ -23,6 +23,8 @@ Dead, empty, outdated (≤ 2024) and search-result URLs are filtered out before 
 The full, continuously re-checked catalog — **111,404 sources across 200 countries and 64,705 ports**, filterable by country / port / protocol — is available at
 👉 **[AD Good — proxy sources by country](https://addgood.dpdns.org/en/proxies)**
 
+Need the proxies themselves for ping / light HTTP requests, or traffic sent for you? → [AD Good — ping proxies & traffic](https://addgood.dpdns.org/en/traffic)
+
 ### Live sources by country (top 15)
 | Country | Sources |
 |---|---|
