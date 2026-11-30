@@ -1,0 +1,9 @@
+https://raw.githubusercontent.com/EDT-Pages/Proxy-List/refs/heads/main/data/http.json
+https://freeproxylist.ru/protocol/http?page=11
+https://hide-my-name.xyz/proxy-list/?start=5504
+https://hide-my-name.me/proxy-list/?start=178
+https://www.freeproxy.world/?port=80&page=36
+https://www.httptunnel.ge/Proxy/Index?sort=port&amp;dir=asc&amp;page=7&amp;pageSize=50
+https://www.freeproxy.world/?type=http&anonymity=&country=&speed=&port=&page=106
+https://freeproxy.world/?type=http&page=465
+https://freeproxy.world/?type=http&page=736
