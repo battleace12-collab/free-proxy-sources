@@ -1,2 +1,1 @@
 https://raw.githubusercontent.com/ARPANET-cyber/MacOS_Proxy/main/Proxy%20List.txt
-https://www.proxyhub.me/ha/nl-socks5-proxy-list.html?page=99
