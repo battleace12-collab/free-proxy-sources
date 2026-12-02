@@ -5,13 +5,15 @@ Dead, empty, outdated (≤ 2024) and search-result URLs are filtered out before 
 
 **Updated:** 2026-12-02 (UTC) · **fresh proxies every day**, a **new source batch every 3 days** (never repeats a previous batch) · **This batch:** 34 sources · 100 proxies · 100 ping proxies
 
+**Last checked:** 2026-12-02 03:13 UTC — every item below was re-opened today; dead ones were removed · **alive now:** 34 sources · 56 proxies · 80 ping proxies
+
 | File | What's inside |
 |---|---|
 | [`sources.txt`](sources.txt) | One URL per line — paste into your scraper / checker |
 | [`sources.tsv`](sources.tsv) | URL · proxies found · top countries · protocol · last checked |
 | [`by-protocol/`](by-protocol) | Same sample split by protocol |
-| [`proxies.txt`](proxies.txt) | 100 free proxies (ip:port) that loaded a full web page in a real browser at last check |
-| [`ping-proxies.txt`](ping-proxies.txt) | 100 free proxies for ping / light requests, checked daily |
+| [`proxies.txt`](proxies.txt) | 56 free proxies (ip:port) that loaded a full web page in a real browser at last check |
+| [`ping-proxies.txt`](ping-proxies.txt) | 80 free proxies for ping / light requests, checked daily |
 | [`stats.json`](stats.json) | Machine-readable counts |
 
 ## How it works
