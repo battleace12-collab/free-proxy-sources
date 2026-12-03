@@ -1,5 +1,15 @@
 https://raw.githubusercontent.com/EDT-Pages/Proxy-List/refs/heads/main/data/http.json
 https://freeproxylist.ru/protocol/http?page=11
+https://huggingface.co/datasets/Taventix/proxy-scraper-snapshots/viewer/default/train?p=612
 https://hide-my-name.xyz/proxy-list/?start=5504
 https://hide-my-name.me/proxy-list/?start=178
 https://www.httptunnel.ge/Proxy/Index?sort=port&amp;dir=asc&amp;page=7&amp;pageSize=50
+https://freeproxyupdate.com/vietnam-vn/fast-response
+https://freeproxyupdate.com/bulgaria-bg/fast-response
+https://litport.net/free-proxy/india
+https://socks5proxies.com/free-proxy-list/port/1971%EB%85%84/?limit=25&offset=350
+https://publicvpnlist.com/proxies/https/?protocol=https&page=39
+https://stormsia.github.io/proxy-list/country/nl?page=7
+https://freeproxyupdate.com/iceland-is
+https://freeproxyupdate.com/mayotte-yt/fast-response
+https://advanced.name/cn/mianfei-daili-liebiao?type=socks5&country=ar
