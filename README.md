@@ -1,9 +1,9 @@
 # Free Proxy Sources, Free Proxies & Free Ping Proxies — checked daily, fresh proxies every day, new sources every 3 days
 
-A **free sample of 31 proxy source URLs** (raw lists, APIs, pages) that each returned **10+ proxies (ip:port) when we opened them in the last 24 hours**.
+A **free sample of 50 proxy source URLs** (raw lists, APIs, pages) that each returned **10+ proxies (ip:port) when we opened them in the last 24 hours**.
 Dead, empty, outdated (≤ 2024) and search-result URLs are filtered out before anything is published.
 
-**Updated:** 2026-12-04 (UTC) · **fresh proxies every day**, a **new source batch every 3 days** (never repeats a previous batch) · **Sources batch:** 2026-11-30 · **This batch:** 31 sources · 100 proxies · 100 ping proxies
+**Updated:** 2026-12-04 (UTC) · **fresh proxies every day**, a **new source batch every 3 days** (never repeats a previous batch) · **Sources batch:** 2026-12-04 · **This batch:** 50 sources · 100 proxies · 100 ping proxies
 
 | File | What's inside |
 |---|---|
@@ -19,8 +19,8 @@ Dead, empty, outdated (≤ 2024) and search-result URLs are filtered out before 
 2. Every source is opened, every `ip:port` is extracted and geolocated, and sources not re-checked within 3 days are dropped.
 3. Every day a fresh set of proxies and ping proxies is published; every 3 days a new random slice of the live sources — items from earlier batches are not repeated.
 
-## Full list (103,524 live sources)
-The full, continuously re-checked catalog — **103,524 sources across 200 countries and 64,691 ports**, filterable by country / port / protocol — is available at
+## Full list (103,695 live sources)
+The full, continuously re-checked catalog — **103,695 sources across 200 countries and 64,691 ports**, filterable by country / port / protocol — is available at
 👉 **[AD Good — proxy sources by country](https://addgood.dpdns.org/en/proxies)**
 
 Need the proxies themselves for ping / light HTTP requests, or traffic sent for you? → [AD Good — ping proxies & traffic](https://addgood.dpdns.org/en/traffic)
@@ -28,30 +28,30 @@ Need the proxies themselves for ping / light HTTP requests, or traffic sent for 
 ### Live sources by country (top 15)
 | Country | Sources |
 |---|---|
-| US | 30,249 |
+| US | 30,273 |
 | CA | 10,397 |
-| RU | 4,755 |
-| CN | 4,530 |
-| DE | 4,365 |
-| ID | 4,017 |
-| GB | 3,504 |
-| VN | 2,832 |
-| SG | 2,753 |
+| RU | 4,756 |
+| CN | 4,531 |
+| DE | 4,367 |
+| ID | 4,012 |
+| GB | 3,505 |
+| VN | 2,837 |
+| SG | 2,754 |
 | NL | 2,734 |
-| FR | 2,704 |
+| FR | 2,705 |
 | SC | 2,301 |
-| AE | 2,003 |
-| TH | 1,991 |
+| AE | 2,005 |
+| TH | 1,992 |
 | BR | 1,933 |
 
 ### By protocol
 | Protocol | Sources |
 |---|---|
-| http | 46,088 |
-| unknown / mixed | 31,009 |
-| https | 27,536 |
-| socks4 | 26,116 |
-| socks5 | 25,112 |
+| http | 46,139 |
+| unknown / mixed | 31,106 |
+| https | 27,540 |
+| socks4 | 26,120 |
+| socks5 | 25,131 |
 
 ## Notes
 - These are **source URLs**, not proxies. Free proxies come and go — always verify before use.

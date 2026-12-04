@@ -1,8 +1,11 @@
-https://raw.githubusercontent.com/picocode1/Proxy-Checker/main/proxies.txt
-https://t.me/s/AR14N24B?q=%23proxy&after=46889
-https://analog-x-proksy.weebly.com/uploads/8/1/7/0/8170616/socks_5_proxy_server_liste_bythriksaw.txt
-https://t.me/s/FXxNET?before=19481
-https://raw.githubusercontent.com/IDname-git/proxy-searcher/main/Source code/Example Proxy Output.txt
-https://t.me/s/Vpn_Click?after=18727
-https://t.me/s/vpnfail_v2ray?before=83117
-https://t.me/s/v2ray_free_conf?after=85621
+https://raw.githubusercontent.com/Saul5662/Proxy-Lists/main/allproxies.txt
+https://raw.githubusercontent.com/cyberbudy/proxy-list-5/main/fliter/source/checkerproxy_net.txt
+https://t.me/s/iProxyChannel?after=3854
+https://proxmint.com/api/free-proxies?country=us&pageSize=200&format=txt
+https://t.me/s/MTproxy22_v2ray?after=3078
+https://github.com/Vadim287/free-proxy/blob/main/world/Cyprus/proxies.txt
+https://mobihub.biz/de/freeproxy/id?page=3
+http://www.ip2location.com/dz/algeria
+https://t.me/s/privatevpns?after=26837
+https://www.ip2location.com/as22547
+https://discourse.haproxy.org/t/haproxy-2-0-ssl-handshake-failure/3954/16
