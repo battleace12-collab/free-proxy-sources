@@ -37,8 +37,6 @@ https://t.me/s/privatevpns?after=26837
 https://t.me/s/beshkan
 https://www.ip2location.com/as22547
 https://raw.githubusercontent.com/litportnet/free-proxy-list/main/proxies/countries/co/socks4.csv
-https://publicvpnlist.com/proxies/country/us/?source=yakumo
-https://raw.githubusercontent.com/litportnet/free-proxy-list/main/proxies/countries/np/socks4.csv
 https://webtoolkits.net/sl/free-proxy-list?page=4
 https://www.freeproxy.world/?type=&anonymity=&country=PR&page=143https://freeproxylist.ru/country/it?page=4
 https://topfreeproxylist.com/zh-tw/country/fr?page=2
