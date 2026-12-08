@@ -1,6 +1,5 @@
 https://raw.githubusercontent.com/nestorchurin/proxy-list/main/proxies/clean/socks5.txt
 https://flamingoproxies.com/free-proxies/lithuania?page=19
-https://socks5proxies.com/free-proxy-list/port/1081/?port=1081&limit=25&offset=50
 https://socks5proxies.com/free-proxy-list/?protocol=socks5&limit=25&offset=675
 https://raw.githubusercontent.com/sarkrui/Proxy-Country-List/main/hookzof/socks5/socks5_bd.txt
 https://advanced.name/freeproxy?country=TH
