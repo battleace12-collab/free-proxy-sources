@@ -2,9 +2,10 @@
   "updated": "2026-12-08",
   "sources_batch": "2026-12-07",
   "sample": 39,
-  "proxies": 100,
-  "ping_proxies": 100,
+  "proxies": 21,
+  "ping_proxies": 44,
   "store_total_sources": 176511,
   "countries": 233,
-  "ports": 63576
+  "ports": 63576,
+  "last_checked_utc": "2026-12-08 02:31"
 }
