@@ -2,7 +2,6 @@ https://raw.githubusercontent.com/alp55/SSL-Proxy-Validator/main/test_proxy.txt
 https://raw.githubusercontent.com/XYW110/free-proxy-pool/main/proxy_ip.json
 https://raw.githubusercontent.com/lkxshaw1334/fresh-proxy-list/main/proxies_US.txt
 https://t.me/s/Farah_VPN?after=397151
-https://t.me/s/PROXY_MTM?before=33625
 https://t.me/s/outlineOpenKey?after=11517
 https://t.me/s/v2rayngvpn?after=33275
 https://t.me/s/FreakConfig?after=10900
