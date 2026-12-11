@@ -28,7 +28,6 @@ https://www.freeproxy.world/?speed=869&page=3
 https://www.freeproxy.world/?type=&anonymity=&country=KE&page=165https://freeproxylist.ru/country/it?page=4
 https://raw.githubusercontent.com/Ch4120N/Ch4120N-Proxy-List/main/countries/LV/proxies.txt
 https://proxmint.com/api/free-proxies?country=ru&pageSize=200&format=txt
-https://mobihub.biz/de/freeproxy/dk
 https://www.mail-archive.com/search?l=haproxy%40formilux.org&q=subject%3A%22SSL+termination%5C%2FSNI+routing%22&a=1&o=newest&f=1
 https://www.ip2location.com/as9890
 https://publicvpnlist.com/proxies/?page=53
@@ -42,9 +41,7 @@ https://www.ip2location.com/as18164
 https://www.ip2location.com/as8970
 https://cyber-gateway.net/nfo/24605-hyperhost-proxy
 https://cyber-gateway.net/nfo/23635-private-australian-proxies
-https://proxy.scdn.io?page=77&per_page=10
 https://cyber-gateway.net/nfo/739-proxy-server-list-3131
 https://cyber-gateway.net/nfo/6967-proxy-server-list-iphone-4
 https://cyber-gateway.net/nfo/31532-how-do-you-get-a-proxy
-https://proxy.scdn.io/?page=284&per_page=10
 https://cyber-gateway.net/nfo/33994-yts-tv-proxy

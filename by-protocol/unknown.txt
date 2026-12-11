@@ -2,7 +2,6 @@ https://raw.githubusercontent.com/crackbest/V2ray-Config/main/config.txt
 http://www.ip2location.com/as12874
 https://router.dahono.com/api/proxy/free?country=MX
 https://proxmint.com/api/free-proxies?country=ru&pageSize=200&format=txt
-https://mobihub.biz/de/freeproxy/dk
 https://www.mail-archive.com/search?l=haproxy%40formilux.org&q=subject%3A%22SSL+termination%5C%2FSNI+routing%22&a=1&o=newest&f=1
 https://www.ip2location.com/as9890
 http://www.ip2location.com/as12099
