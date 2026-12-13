@@ -4,7 +4,6 @@ https://publicvpnlist.com/proxies/export.php?source=proxifly&amp;country=AU&amp;
 https://cdn.jsdelivr.net/gh/proxifly/free-proxy-list@main/proxies/countries/SG/data.txt
 https://huggingface.co/datasets/Taventix/proxy-scraper-snapshots/viewer/default/train?p=600
 https://www.freeproxy.world/?country=ID&amp%3Bpage=2&page=1
-https://topfreeproxylist.com/id/country/in?page=6
 https://www.okeyproxy.com/de/proxy/kategorie/proxies/location/feed
 https://www.socks5proxies.com/free-proxy-list/?protocol=socks5&limit=25&offset=1500
 https://onlinecybertools.com/proxies?country=the-netherlands&anonymity=elite&https=0
