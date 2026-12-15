@@ -1,17 +1,3 @@
 https://raw.githubusercontent.com/MohammadKobirShah/ProxyScraper-Pro/main/output/proxies_elite.txt
-http://www.ip2location.com/as23674
-http://www.ip2location.com/as26101
 https://raw.githubusercontent.com/gitbabax/V2rayCollector/main/trojan_iran.txt
-http://www.ip2location.com/as23528
-http://www.ip2location.com/as398885
-http://www.ip2location.com/as393942
-http://www.ip2location.com/as262374
-https://www.ip2location.com/as5277
 https://raw.githubusercontent.com/Linku-git/V2rayCollector/main/vless_iran.txt
-http://www.ip2location.com/as20910
-http://www.ip2location.com/as21214
-http://www.ip2location.com/as10971
-http://www.ip2location.com/as395261
-https://www.ip2location.com/as60267
-http://www.ip2location.com/as11031
-http://www.ip2location.com/as200424

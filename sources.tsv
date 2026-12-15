@@ -1,17 +1,14 @@
 url	proxies_found	top_countries	protocol	checked_utc
 https://cdn.jsdelivr.net/gh/vmheaven/VMHeaven-Free-Proxy-Updated@main/allproxy.txt	7298	ID US CN	https,http,socks5,socks4	2026-12-12 05:01
 https://raw.githubusercontent.com/MohammadKobirShah/ProxyScraper-Pro/main/output/proxies_elite.txt	796	US SG ID	unknown	2026-12-12 05:02
-http://www.ip2location.com/as23674	555	PK SC IE	unknown	2026-12-12 05:03
 https://raw.githubusercontent.com/gnxD3RfTT2WE/checked-proxy-list/main/socks5.txt	500	US RU CN	socks5	2026-12-12 09:33
 https://publicvpnlist.com/proxies/export.php?source=proxifly&amp;country=AU&amp;format=txt	360	US VN ID	http,socks5,socks4	2026-12-12 09:34
 https://cdn.jsdelivr.net/gh/proxifly/free-proxy-list@main/proxies/countries/SG/data.txt	233	SG US GB	socks5,http,socks4,https	2026-12-12 09:34
 https://proxy-scraper.de/http	164	ZW US CN	http	2026-12-12 05:04
 https://raw.githubusercontent.com/gnxD3RfTT2WE/proxy-checker-list/HEAD/socks4.txt	156	VN ID IR	socks4	2026-12-12 09:34
-http://www.ip2location.com/as26101	120	US	unknown	2026-12-12 09:52
 https://freeproxylist.ru/country/us?page=17	100	US DE	http,https	2026-12-12 09:35
 https://raw.githubusercontent.com/gitbabax/V2rayCollector/main/trojan_iran.txt	99	US RO LU	unknown	2026-12-12 05:05
 https://huggingface.co/datasets/Taventix/proxy-scraper-snapshots/viewer/default/train?p=600	99	US AE ID	http,socks4,socks5	2026-12-12 06:37
-http://www.ip2location.com/as23528	91	US GB	unknown	2026-12-12 09:52
 https://hide-my-name.me/proxy-list/?start=182	64	US NL IM	http	2026-12-12 05:10
 https://hide-my-name.work/proxy-list/?start=4672	64	US GB IM	http	2026-12-12 05:07
 https://hidethe.fun/proxy-list/?start=2752	64	US NL GB	http	2026-12-12 05:09
@@ -26,25 +23,13 @@ https://freeproxy.world/?type=http&page=568	50	US NL DE	http	2026-12-12 05:16
 https://freeproxy.world/?type=socks4&page=11	50	US SG ID	socks4,http	2026-12-12 05:15
 https://freeproxy.world/?speed=5303&page=15	50	US SC AZ	http,https	2026-12-12 09:52
 https://www.freeproxy.world/?country=ID&amp%3Bpage=2&page=1	50	ID SG US	http,socks5,socks4	2026-12-12 09:52
-http://www.ip2location.com/as398885	30	US	unknown	2026-12-12 14:42
-http://www.ip2location.com/as393942	30	US AE GB	unknown	2026-12-12 14:12
 https://www.okeyproxy.com/de/proxy/kategorie/proxies/location/feed	30	PK IN CN	http,https,socks5	2026-12-12 05:18
 https://www.socks5proxies.com/free-proxy-list/?protocol=socks5&limit=25&offset=1500	25	US BR HU	socks5	2026-12-12 07:46
 https://www.socks5proxies.com/free-proxy-list/?limit=25&offset=475	25	CN US PH	http	2026-12-12 05:20
 https://onlinecybertools.com/proxies?country=the-netherlands&anonymity=elite&https=0	24	NL US DE	http,socks5,socks4,https	2026-12-12 05:22
-http://www.ip2location.com/as262374	24	BR	unknown	2026-12-12 09:52
-https://www.ip2location.com/as5277	24	US	unknown	2026-12-12 09:57
 https://raw.githubusercontent.com/Linku-git/V2rayCollector/main/vless_iran.txt	23	DE US RO	unknown	2026-12-12 09:57
 https://mobihub.biz/uk/freeproxy/de/http?page=1	22	DE BG AU	http	2026-12-12 09:59
-http://www.ip2location.com/as20910	21	LV	unknown	2026-12-12 08:28
 https://advanced.name/fr/liste-de-proxys-gratuits?type=http&country=ie	20	IM LT RU	http	2026-12-12 06:30
 https://advanced.name/ru/freeproxy?country=sr&page=5	20	US PY CO	socks5,http,socks4,https	2026-12-12 07:21
-http://www.ip2location.com/as21214	17	GE	unknown	2026-12-12 08:28
-http://www.ip2location.com/as10971	14	US	unknown	2026-12-12 05:24
-http://www.ip2location.com/as395261	14	CA	unknown	2026-12-12 14:12
-https://github.com/vmheaven/VMHeaven.io-Free-Proxy-List/blob/main/Country/FR/https.txt	12	FR DE	https	2026-12-12 05:24
-https://www.ip2location.com/as60267	12	ES	unknown	2026-12-12 10:02
-http://www.ip2location.com/as11031	12	CA GB HK	unknown	2026-12-12 05:25
-http://www.ip2location.com/as200424	12	IT	unknown	2026-12-12 08:27
 https://topfreeproxylist.com/id/country/cm?page=3	11	CM	http	2026-12-12 05:26
 https://proxyfreeonly.com/free-proxy-list/benin	11	NG BJ GN	http,socks5,https,socks4	2026-12-12 05:27
