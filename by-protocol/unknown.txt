@@ -1,3 +1,11 @@
-https://raw.githubusercontent.com/MohammadKobirShah/ProxyScraper-Pro/main/output/proxies_elite.txt
-https://raw.githubusercontent.com/gitbabax/V2rayCollector/main/trojan_iran.txt
-https://raw.githubusercontent.com/Linku-git/V2rayCollector/main/vless_iran.txt
+https://raw.githubusercontent.com/w1770946466/Auto_proxy/main/sub/2401/240125.txt
+https://raw.githubusercontent.com/Argh73/VpnConfigCollector/main/Sub36.txt
+https://raw.githubusercontent.com/Argh73/VpnConfigCollector/main/Sub46.txt
+https://t.me/s/FXxNET?after=38043
+https://www.flashproxy.com/fr/resources/free-european-isp-proxies
+https://www.flashproxy.com/ru/resources/free-american-isp-proxies
+https://fastly.jsdelivr.net/gh/parserpp/ip_ports@main/proxyinfo.txt
+https://t.me/s/meliproxyy/37884?q=%23wireguard
+https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/proxies/countries/ec/data.json
+https://raw.githubusercontent.com/pralinkhaira/Instagram-Bruter/main/Password%20And%20Proxy%20Files/proxies.txt
+https://papaproxy.net/country/brazil.php
