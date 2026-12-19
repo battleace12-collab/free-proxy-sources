@@ -1,6 +1,5 @@
 https://raw.githubusercontent.com/w1770946466/Auto_proxy/main/sub/2401/240125.txt
 https://t.me/s/FXxNET?after=38043
-https://www.flashproxy.com/fr/resources/free-european-isp-proxies
 https://www.flashproxy.com/ru/resources/free-american-isp-proxies
 https://t.me/s/meliproxyy/37884?q=%23wireguard
 https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/proxies/countries/ec/data.json

@@ -23,7 +23,6 @@ https://freeproxy.world/?speed=1535&page=10
 https://freeproxy.world/?type=http&page=508
 https://www.freeproxy.world/?speed=2980
 https://proxy.developer.pm/it/anonymity/anonymous
-https://www.flashproxy.com/fr/resources/free-european-isp-proxies
 https://www.flashproxy.com/ru/resources/free-american-isp-proxies
 https://t.me/s/meliproxyy/37884?q=%23wireguard
 https://cn.freevpnnode.com/free-proxy?page=516
