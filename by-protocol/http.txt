@@ -24,5 +24,4 @@ https://www.socks5proxies.com/free-proxy-list/protocol/http/?port=18080
 https://www.socks5proxies.com/free-proxy-list/protocol/http/?protocol=http&port=1981&limit=25&offset=25
 https://mobihub.biz/de/freeproxy/kz/http?page=2
 https://www.freeproxy.world/?type=&anonymity=&country=CM&page=159https://freeproxylist.ru/country/it?page=4
-https://proxy-free.com/free-proxy-list/finland/?page=3
 https://databay.com/pl/free-proxy-list

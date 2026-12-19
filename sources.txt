@@ -34,13 +34,11 @@ https://t.me/s/MTproxy22_v2ray?after=2831
 https://advanced.name/pt/lista-de-proxies-gratis?country=ye
 http://fineproxy.org/pt/free-proxies/asia/india/
 https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&proxy_format=ipport&format=text&country=NP&page=1
-https://mobihub.biz/hi/freeproxy/bi/socks4
 https://forumaboutproxy.com/general-discussions/your-proxy-lists/?action=printpage;PHPSESSID=2tc9pj2o9u88s9hrld926lkfl2
 https://www.socks5proxies.com/free-proxy-list/protocol/http/?port=18080
 https://www.socks5proxies.com/free-proxy-list/protocol/http/?protocol=http&port=1981&limit=25&offset=25
 https://mobihub.biz/de/freeproxy/kz/http?page=2
 https://www.freeproxy.world/?type=&anonymity=&country=CM&page=159https://freeproxylist.ru/country/it?page=4
-https://proxy-free.com/free-proxy-list/finland/?page=3
 https://t.me/s/proxy_kafee/46057?q=%23%D8%A2%D9%85%D9%88%D8%B2%D8%B4
 https://t.me/s/proxy_kafee/46057?q=%23%D9%86%D9%BE%D8%B3%D8%AA%D8%B1_%D9%86%D8%AA
 https://t.me/s/proxy_kafee?after=49861
