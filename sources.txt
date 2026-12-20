@@ -25,9 +25,7 @@ https://t.me/s/v2raych?after=529811
 https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/proxies/countries/np/data.txt
 https://proxy-free.com/free-proxy-list/netherlands/?page=2
 https://raw.githubusercontent.com/proxifly/free-proxy-list/master/proxies/countries/AE/data.csv
-https://jp.freevpnnode.com/free-proxy?page=252
 https://t.me/s/meliproxyy/37913?q=%23%D9%88%DB%8C_%D9%BE%DB%8C_%D8%A7%D9%86
-https://proxy.developer.pm/en/country/ca?page=1
 https://socks5proxies.com/free-proxy-list/protocol/socks5/?country=COUNTRY&protocol=socks5&limit=25&offset=225
 https://mobihub.biz/pt/freeproxy/ca?page=7
 https://t.me/s/MTproxy22_v2ray?after=2831
