@@ -12,15 +12,8 @@ https://hide-my-name.xyz/proxy-list/?start=8128
 https://hide-my-name.me/proxy-list/?start=308
 https://webtoolkits.net/hy/free-proxy-list?page=1
 https://proxmint.com/free-proxies/socks4/papua%20new%20guinea
-https://freeproxy.world/?country=PE&page=1
-https://www.freeproxy.world/?anonymity=1&page=159
-https://www.freeproxy.world/?type=socks5&anonymity=&country=&speed=&port=&page=130
-https://freeproxy.world/?type=https&page=2
 https://flamingoproxies.com/free-proxies/ireland?page=23
-https://www.freeproxy.world/?country=ES&amp;page=3&page=2
-https://freeproxy.world/?anonymity=4&page=107
 https://topfreeproxylist.com/es/country/sg
-https://mobihub.biz/de/freeproxy/mu/http?page=2
 https://t.me/s/v2raych?after=529811
 https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/proxies/countries/np/data.txt
 https://proxy-free.com/free-proxy-list/netherlands/?page=2
@@ -32,11 +25,6 @@ https://t.me/s/MTproxy22_v2ray?after=2831
 https://advanced.name/pt/lista-de-proxies-gratis?country=ye
 http://fineproxy.org/pt/free-proxies/asia/india/
 https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&proxy_format=ipport&format=text&country=NP&page=1
-https://forumaboutproxy.com/general-discussions/your-proxy-lists/?action=printpage;PHPSESSID=2tc9pj2o9u88s9hrld926lkfl2
-https://www.socks5proxies.com/free-proxy-list/protocol/http/?port=18080
-https://www.socks5proxies.com/free-proxy-list/protocol/http/?protocol=http&port=1981&limit=25&offset=25
-https://mobihub.biz/de/freeproxy/kz/http?page=2
-https://www.freeproxy.world/?type=&anonymity=&country=CM&page=159https://freeproxylist.ru/country/it?page=4
 https://t.me/s/proxy_kafee/46057?q=%23%D8%A2%D9%85%D9%88%D8%B2%D8%B4
 https://t.me/s/proxy_kafee/46057?q=%23%D9%86%D9%BE%D8%B3%D8%AA%D8%B1_%D9%86%D8%AA
 https://t.me/s/proxy_kafee?after=49861
