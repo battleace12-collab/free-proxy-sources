@@ -29,16 +29,11 @@ https://onlinecybertools.com/proxies?country=tuvalu
 https://mobihub.biz/hi/freeproxy/gu?page=2
 https://mobihub.biz/de/freeproxy/tt/http?page=3
 https://api.proxyscrape.com/v4/free-proxy-list/get?request=get_proxies&protocol=http&proxy_format=ipport&format=text&timeout=20000&country=us&page=20
-https://ru.freevpnnode.com/free-proxy-for-venezuela?page=1
-https://jp.freevpnnode.com/free-proxy-for-australia
 https://socks5proxies.com/free-proxy-list/port/8080/?port=8080&limit=25&offset=450
 https://topfreeproxylist.com/zh-cn/country/fi
-https://cn.freevpnnode.com/free-proxy-for-kazakhstan?page=7
 https://publicvpnlist.com/proxies/country/ca/?country=NL9
-https://www.freevpnnode.com/free-proxy-for-japan?page=6
 https://publicvpnlist.com/proxies/country/co/?country=VN
 https://mobihub.biz/freeproxy/tr?page=2
 https://advanced.name/freeproxy?country=gl&page=1
 https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&proxy_format=ipport&format=text&country=CN&page=4
-https://mobihub.biz/tr/freeproxy/cn/http?page=6
 https://mobihub.biz/tr/freeproxy/zm/http
