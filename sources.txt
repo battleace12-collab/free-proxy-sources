@@ -12,7 +12,6 @@ https://hide-my-name.club/proxy-list/?start=7040
 https://webtoolkits.net/es/lista-proxy-gratis?page=1
 https://hide-my-name.me/proxy-list/?start=2836
 https://hixxxx.name/proxy-list/?start=32
-https://gitlab.com/_mavis_/proxy_list/-/raw/main/proxy_list.txt
 https://hide-my-name.me/proxy-list/?start=1450
 https://hide-my-name.me/proxy-list/?start=10880
 https://hide-my-name.me/proxy-list/?start=264
@@ -35,7 +34,6 @@ https://mobihub.biz/fr/freeproxy/af/http
 https://api.proxyscrape.com/v4/free-proxy-list/get?request=get_proxies&protocol=http&proxy_format=ipport&format=text&timeout=20000&country=ar&page=4
 https://bgp.he.net/AS134090
 https://t.me/s/vmesc?after=14340
-https://advanced.name/ar/qaimat-broksi-majaniya?type=socks5&country=fi
 https://topfreeproxylist.com/it/protocol/socks5?page=27
 https://www.freeproxy.world/?type=&anonymity=&country=AM&page=51https://freeproxylist.ru/country/it?page=4
 https://www.freeproxy.world/?type=&anonymity=&country=AM&page=77https://freeproxylist.ru/country/it?page=4
@@ -44,7 +42,5 @@ https://tgproxy.pink/fa/stable/
 https://t.me/s/DeamNet_proxy?before=55708
 https://cyber-gateway.net/nfo/7041-japan-proxy-server-site
 https://papaproxy.net/ru/country/kazakhstan.php
-https://proxy.scdn.io?page=259&per_page=10
 https://cyber-gateway.net/nfo/38324-malwarebytes-proxy-server
 https://cyber-gateway.net/nfo/5234-proxy-server-homelab
-https://proxy.scdn.io?page=61&per_page=10
